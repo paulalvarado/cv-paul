@@ -1,0 +1,235 @@
+\documentclass[letterpaper,12pt]{article}
+
+% =====================  Codificación, idioma y tipografía  =====================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{mathptmx}        % Times: conserva el aire del CV original
+\usepackage{microtype}
+
+% =====================  Márgenes  =====================
+\usepackage{anysize}
+\marginsize{2cm}{2cm}{2cm}{2cm}
+
+% =====================  Color, tablas y gráficos  =====================
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[explicit]{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+
+% =====================  Paleta monocroma (blanco y negro)  =====================
+\definecolor{blackink}{HTML}{000000}      % negro para títulos, reglas y cabeceras
+\definecolor{graytext}{HTML}{555555}      % gris de apoyo para datos secundarios
+\definecolor{rowalt}{HTML}{F2F2F2}        % gris muy claro para filas alternas
+
+% =====================  Enlaces  =====================
+\hypersetup{
+  hidelinks,
+  pdftitle   = {Currículum Vitae — Paúl Pérez},
+  pdfauthor  = {Paúl Pérez}
+}
+
+% =====================  Cabecera y pie  =====================
+\setlength{\headheight}{23pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{{\color{blackink}\hbox to\headwidth{\hrulefill}}}
+\fancyhead[L]{\footnotesize\color{graytext} Paúl Pérez}
+\fancyhead[R]{\footnotesize\color{graytext} Senior Full Stack Developer}
+\fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Currículum Vitae~·~Página \thepage~de~\pageref{LastPage}}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrule}{{\color{blackink}\hbox to\headwidth{\hrulefill}}}%
+  \fancyhead[L]{\footnotesize\color{graytext} Paúl Pérez}%
+  \fancyhead[R]{\footnotesize\color{graytext} Senior Full Stack Developer}%
+  \fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Currículum Vitae~·~Página \thepage~de~\pageref{LastPage}}%
+}
+% Primera página: sin cabecera, porque el propio encabezado del CV ya lleva los datos
+\fancypagestyle{primera}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\headrule}{}%
+  \fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Currículum Vitae~·~Página \thepage~de~\pageref{LastPage}}%
+}
+
+% =====================  Estilo de secciones  =====================
+\setcounter{secnumdepth}{0}
+\titleformat{\section}[block]
+  {\normalfont\large\bfseries\color{blackink}}
+  {}{0pt}{#1}
+  [\vspace{-3pt}{\color{blackink}\titlerule[1pt]}]
+\titlespacing*{\section}{0pt}{13pt}{5pt}
+
+% =====================  Tipografía general  =====================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{
+  leftmargin = 1.1em,
+  label      = \textbullet,
+  topsep     = 3pt,
+  itemsep    = 2.5pt,
+  parsep     = 0pt,
+  partopsep  = 0pt
+}
+
+% =====================  Macros de contenido  =====================
+% Cabecera de tabla: fondo negro con texto blanco
+\newcommand{\cab}[1]{\textcolor{white}{\textbf{#1}}}
+
+% Puesto: cargo a la izquierda, fechas a la derecha, organización en cursiva
+\newcommand{\puesto}[3]{%
+  \par\vspace{8pt}%
+  \noindent{\bfseries\color{blackink} #1}\hfill{\small\color{graytext} #2}\par
+  \vspace{1pt}%
+  \noindent{\itshape\color{graytext} #3}\par
+  \vspace{2pt}%
+}
+
+% Proyecto: nombre en negrita y stack alineado a la derecha
+\newcommand{\proyecto}[2]{%
+  \par\vspace{7pt}%
+  \noindent{\bfseries\color{blackink} #1}\par
+  \vspace{1pt}%
+  {\raggedleft\small\color{graytext} #2\par}%
+  \vspace{1pt}%
+}
+
+% Habilidad: etiqueta y valor en dos columnas
+\newcommand{\habilidad}[2]{%
+  \par\vspace{4pt}%
+  \noindent
+  \begin{minipage}[t]{5cm}\raggedright{\bfseries\color{blackink} #1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{12.2cm}\raggedright #2\end{minipage}\par\nobreak
+}
+
+% =========================================================================
+\begin{document}
+\thispagestyle{primera}
+
+% ------------------------------------------------------------------
+%  Encabezado del currículum
+% ------------------------------------------------------------------
+\begin{center}
+  {\LARGE\bfseries\color{blackink} PAÚL PÉREZ}\par\vspace{5pt}
+  {\small\color{graytext} San Salvador, El Salvador~•~+503 7956 8140~•~\href{mailto:paulperezsv@gmail.com}{paulperezsv@gmail.com}}\par\vspace{1pt}
+  {\small\color{graytext} \href{https://linkedin.com/in/paul-perez-dev}{linkedin.com/in/paul-perez-dev}~•~\href{https://github.com/paulalvarado}{github.com/paulalvarado}}\par
+\end{center}
+\vspace{-6pt}
+{\color{blackink}\rule{\linewidth}{1pt}}
+
+% ------------------------------------------------------------------
+\section{PERFIL PROFESIONAL}
+
+\noindent\colorbox{rowalt}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \vspace{2pt}
+    Senior Full Stack Developer con más de 8 años de experiencia en el diseño, desarrollo y despliegue de plataformas web de alto rendimiento. Especializado en React, TypeScript, Node.js y PHP.
+    \vspace{2pt}
+  }%
+}
+
+% ------------------------------------------------------------------
+\section{EXPERIENCIA PROFESIONAL}
+
+\puesto{Senior Full Stack Developer}{octubre 2019 – presente}{Web Informática S.A. de C.V., San Salvador, El Salvador}
+\begin{itemize}
+  \item Lideré la arquitectura full-stack de plataformas empresariales con React, TypeScript, Node.js y PHP (Laravel, CodeIgniter), reduciendo la deuda técnica de sistemas legados.
+  \item Construí SPAs y paneles administrativos con React y TypeScript sobre Vite e Inertia, con Tailwind CSS, componentes accesibles (Radix / Headless UI) y estado con Zustand, TanStack Query, React Hook Form y Zod.
+  \item Implementé autenticación y seguridad: JWT, Passport, Sanctum, OAuth, cifrado de credenciales y control de roles y permisos.
+  \item Diseñé y optimicé bases de datos en MySQL, SQL Server y PostgreSQL, con Redis para caché y colas de trabajo.
+  \item Automaticé el despliegue con Docker, Docker Compose y Dokploy, con CI/CD en GitHub Actions.
+  \item Integré ERP Odoo (XML-RPC), facturación electrónica (DTE), pasarelas de pago y almacenamiento en AWS S3 y Google Cloud.
+  \item Automaticé reportes y documentos empresariales (Excel y PDF) con PhpSpreadsheet, TCPDF, FPDF y Dompdf.
+  \item Apliqué estándares de calidad: pruebas con PHPUnit, Pest, Jest y Vitest, ESLint / Prettier, migraciones versionadas y pipelines CI/CD en GitHub Actions.
+  \item Documenté arquitectura y funcionalidad (LaTeX, Markdown y diagramas) e incorporé flujos asistidos por IA con verificación por checkpoints, acelerando entregas sin perder trazabilidad.
+\end{itemize}
+
+\puesto{Full Stack Developer}{agosto 2023 – junio 2024}{English 4 Call Center S.A. de C.V., San Salvador, El Salvador}
+\begin{itemize}
+  \item Migré plataformas legacy en CodeIgniter a servicios modernos en Node.js, documentando endpoints y separando responsabilidades por capas.
+  \item Desarrollé interfaces reactivas en React y TypeScript a partir de prototipos de Figma.
+  \item Automaticé despliegues con Docker y mantuve la infraestructura cloud de entornos educativos.
+  \item Implementé autenticación con JWT, integración de servicios REST de terceros y optimización de consultas a base de datos.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{FORMACIÓN Y CERTIFICACIONES}
+
+\renewcommand{\arraystretch}{1.5}
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{9.6cm}p{1.4cm}@{}}
+\rowcolor{blackink} \cab{Certificación} & \cab{Institución} & \cab{Año} \\
+\rowcolor{rowalt} Certificación — Programador Analista en Lenguaje PHP & Proyecto USAID Puentes para el Empleo y la Cámara Salvadoreña de Tecnologías de Información y Comunicaciones & 2019 \\
+Bachillerato Administrativo Contable & Centro Escolar Amatepec, San Salvador, El Salvador & 2018 \\
+\end{tabular}
+\end{table}
+
+% ------------------------------------------------------------------
+\section{EXPERIENCIA PROFESIONAL (CONTINUACIÓN)}
+
+\puesto{Web Developer \& CMS Specialist}{2017 – 2019}{Freelance \& Consulting, San Salvador, El Salvador}
+\begin{itemize}
+  \item Desarrollé sitios corporativos y tiendas en línea con WordPress, WooCommerce, Elementor y Divi.
+  \item Implementé e-commerce con WooCommerce: catálogos, checkout, pasarelas de pago e integración con servicios de correo y analítica.
+  \item Diseñé interfaces a partir de prototipos de Figma, con sistemas de componentes reutilizables y enfoque mobile-first.
+  \item Construí soluciones de inventario, facturación y reportería con PHP, MySQL y SQL Server para clientes de distintos sectores.
+  \item Ejecuté consultorías de optimización de rendimiento web (WPO) y auditorías SEO técnica y on-page.
+  \item Documenté procesos, manuales de usuario y entregables técnicos para clientes.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{PROYECTOS DESTACADOS}
+
+\proyecto{NUMO — Automatización contable con IA}{React · CodeIgniter 4 · Gemini · Odoo · Docker}
+\begin{itemize}
+  \item Diseñé la arquitectura full-stack: API en CodeIgniter 4, SPA en React 19 y MySQL con Docker.
+  \item Integré OCR con Gemini, sincronización con Odoo ERP (XML-RPC) y facturación electrónica (DTE).
+\end{itemize}
+
+\proyecto{DALE CLICK SV — Marketplace de subastas}{React · TypeScript · CodeIgniter 4 · JWT}
+\begin{itemize}
+  \item Desarrollé el marketplace de compras y subastas, con comprador, vendedor verificado y pagos.
+  \item Construí la API con JWT y Google OAuth: perfil, verificación de identidad y dashboard.
+\end{itemize}
+
+\proyecto{TRANSEXPRESS — Courier y shopping mall}{React · Node.js · PHP · AWS S3 · Firebase}
+\begin{itemize}
+  \item Desarrollé la plataforma de compra y envío de paquetes desde EE. UU. y los paneles de pedidos.
+  \item Integré AWS S3, Firebase y una API en Node.js con TypeScript, desplegada con Docker.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\section{HABILIDADES TÉCNICAS}
+
+\habilidad{Lenguajes:}{PHP, JavaScript / TypeScript, SQL, C\# (.NET, en formación)}
+\habilidad{Frontend y UX:}{React 19, Next.js, TypeScript, Tailwind CSS, Inertia, Zustand / Redux, TanStack Query, Vite, SPAs, PWAs, Bootstrap, diseño responsive}
+\habilidad{Backend y APIs:}{Node.js (Express, NestJS), Laravel, CodeIgniter 3/4, REST / SOAP / XML-RPC, plugins y APIs a medida}
+\habilidad{Datos e infraestructura:}{MySQL, SQL Server, PostgreSQL, MongoDB, Redis (caché y colas), Docker, Docker Compose, Nginx, AWS S3, Google Cloud, Firebase, Git}
+\habilidad{Calidad y DevOps:}{CI/CD (GitHub Actions), Dokploy, PHPUnit / Pest, Jest / Vitest, ESLint / Prettier, migraciones versionadas, despliegue automatizado}
+\habilidad{CMS y diseño:}{WordPress, WooCommerce, Elementor, Divi, Figma, WPO y SEO técnico}
+\habilidad{IA e integraciones:}{OpenAI / Gemini, prompt engineering, automatización de flujos, Odoo (XML-RPC), facturación electrónica (DTE), pasarelas de pago, Firebase Auth / FCM}
+\habilidad{Metodologías:}{Principios SOLID, patrones de diseño, integración continua, documentación técnica (LaTeX y Markdown)}
+
+% ------------------------------------------------------------------
+\section{IDIOMAS}
+
+\renewcommand{\arraystretch}{1.5}
+\begin{table}[H]
+\begin{tabular}{@{}p{3.4cm}p{7cm}@{}}
+\rowcolor{blackink} \cab{Idioma} & \cab{Nivel} \\
+\rowcolor{rowalt} \textbf{Español:} & nativo \\
+\textbf{Inglés:} & B2 — intermedio alto \\
+\end{tabular}
+\end{table}
+
+\end{document}

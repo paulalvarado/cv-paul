@@ -1,0 +1,2096 @@
+{
+  "version": "2.19",
+  "children": [
+    {
+      "type": "frame",
+      "id": "MY3GL",
+      "x": 160,
+      "y": 79.5,
+      "name": "CV Harvard A4 — Página 1",
+      "clip": true,
+      "width": 594,
+      "height": 842,
+      "fill": "#ffffffff",
+      "layout": "vertical",
+      "gap": 7,
+      "padding": [
+        34,
+        48,
+        30,
+        48
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "gX5yL",
+          "name": "Encabezado",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 3,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "xBgAL",
+              "name": "Nombre completo",
+              "fill": "#000000",
+              "content": "PAÚL PÉREZ",
+              "textAlign": "center",
+              "fontFamily": "Times New Roman",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "J0wyb",
+              "name": "Contacto — línea 1",
+              "fill": "#333333",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "San Salvador, El Salvador  •  +503 7956 8140  •  paulperezsv@gmail.com",
+              "lineHeight": 1.35,
+              "textAlign": "center",
+              "fontFamily": "Times New Roman",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "DdCgI",
+              "name": "Contacto — línea 2",
+              "fill": "#333333",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "linkedin.com/in/paul-perez-dev  •  github.com/paulalvarado",
+              "lineHeight": 1.35,
+              "textAlign": "center",
+              "fontFamily": "Times New Roman",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "id": "y3dbeD",
+              "name": "Regla encabezado",
+              "fill": "#000000",
+              "width": "fill_container",
+              "height": 1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ErHAT",
+          "name": "Sección — PERFIL PROFESIONAL",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "frame",
+              "id": "WbxBK",
+              "name": "Encabezado — PERFIL PROFESIONAL",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J41YO",
+                  "name": "Título — PERFIL PROFESIONAL",
+                  "fill": "#000000",
+                  "content": "PERFIL PROFESIONAL",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "rhmbq",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "o6XJKB",
+              "name": "Perfil",
+              "fill": "#222222",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Senior Full Stack Developer con más de 8 años de experiencia en el diseño, desarrollo y despliegue de plataformas web de alto rendimiento. Especializado en React, TypeScript, Node.js y PHP.",
+              "lineHeight": 1.35,
+              "fontFamily": "Times New Roman",
+              "fontSize": 10,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "iT1Ct",
+          "name": "Sección — EXPERIENCIA PROFESIONAL",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 9,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jssGG",
+              "name": "Encabezado — EXPERIENCIA PROFESIONAL",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jeWp6",
+                  "name": "Título — EXPERIENCIA PROFESIONAL",
+                  "fill": "#000000",
+                  "content": "EXPERIENCIA PROFESIONAL",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "pIZDU",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dRTcg",
+              "name": "Puesto — Senior Full Stack Developer",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z6OZLZ",
+                  "name": "Línea — Senior Full Stack Developer",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n8eVrN",
+                      "name": "Cargo",
+                      "fill": "#000000",
+                      "content": "Senior Full Stack Developer",
+                      "lineHeight": 1.35,
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bxFLF",
+                      "name": "Fechas",
+                      "fill": "#333333",
+                      "content": "octubre 2019 – presente",
+                      "lineHeight": 1.35,
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "xafqI",
+                  "name": "Organización",
+                  "fill": "#444444",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Web Informática S.A. de C.V., San Salvador, El Salvador",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "frame",
+                  "id": "ERl68",
+                  "name": "Logros",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MG9pD",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "S2Ot0",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VXBtW",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Lideré la arquitectura full-stack de plataformas empresariales con React, TypeScript, Node.js y PHP (Laravel, CodeIgniter), reduciendo la deuda técnica de sistemas legados.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gyNx4",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J7PjA3",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UYDeb",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Construí SPAs y paneles administrativos con React y TypeScript sobre Vite e Inertia, con Tailwind CSS, componentes accesibles (Radix / Headless UI) y estado con Zustand, TanStack Query, React Hook Form y Zod.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "c9P07B",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pc0yW",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Flxjf",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Implementé autenticación y seguridad: JWT, Passport, Sanctum, OAuth, cifrado de credenciales y control de roles y permisos.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NE20c",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jUfhq",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qnDxO",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Diseñé y optimicé bases de datos en MySQL, SQL Server y PostgreSQL, con Redis para caché y colas de trabajo.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n9Hqg0",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dNxod",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JCx8s",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Automaticé el despliegue con Docker, Docker Compose y Dokploy, con CI/CD en GitHub Actions.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P1AE5S",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Cld8t",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kFz0n",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Integré ERP Odoo (XML-RPC), facturación electrónica (DTE), pasarelas de pago y almacenamiento en AWS S3 y Google Cloud.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TJUlG",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m3Wf9J",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TVHRN",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Automaticé reportes y documentos empresariales (Excel y PDF) con PhpSpreadsheet, TCPDF, FPDF y Dompdf.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n3wVY6",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CVFYa",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qq6V1",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Apliqué estándares de calidad: pruebas con PHPUnit, Pest, Jest y Vitest, ESLint / Prettier, migraciones versionadas y pipelines CI/CD en GitHub Actions.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Dc8Rr",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UnYDi",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fy70f",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Documenté arquitectura y funcionalidad (LaTeX, Markdown y diagramas) e incorporé flujos asistidos por IA con verificación por checkpoints, acelerando entregas sin perder trazabilidad.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y8QrC",
+              "name": "Puesto — Full Stack Developer",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mbvCM",
+                  "name": "Línea — Full Stack Developer",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "j9myOh",
+                      "name": "Cargo",
+                      "fill": "#000000",
+                      "content": "Full Stack Developer",
+                      "lineHeight": 1.35,
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wv97I",
+                      "name": "Fechas",
+                      "fill": "#333333",
+                      "content": "agosto 2023 – junio 2024",
+                      "lineHeight": 1.35,
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "GCtGZ",
+                  "name": "Organización",
+                  "fill": "#444444",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "English 4 Call Center S.A. de C.V., San Salvador, El Salvador",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "frame",
+                  "id": "ZDbON",
+                  "name": "Logros",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zLOXX",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wM97a",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FLg4y",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Migré plataformas legacy en CodeIgniter a servicios modernos en Node.js, documentando endpoints y separando responsabilidades por capas.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lGPxu",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nfxhv",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nSoTD",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Desarrollé interfaces reactivas en React y TypeScript a partir de prototipos de Figma.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M0i8XV",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MZ93A",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KjT2M",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Automaticé despliegues con Docker y mantuve la infraestructura cloud de entornos educativos.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gYIHV",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zta9d",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J85zq",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Implementé autenticación con JWT, integración de servicios REST de terceros y optimización de consultas a base de datos.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "v8n2z",
+          "layoutPosition": "absolute",
+          "x": 48,
+          "y": 794,
+          "name": "Pie de página 1",
+          "fill": "#777777",
+          "textGrowth": "fixed-width",
+          "width": 498,
+          "content": "Paúl Pérez  ·  Currículum Vitae  ·  Página 1 de 2",
+          "lineHeight": 1.35,
+          "textAlign": "center",
+          "fontFamily": "Times New Roman",
+          "fontSize": 8.5,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "k3j8KP",
+          "name": "Sección — FORMACIÓN Y CERTIFICACIONES",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZUgcF",
+              "name": "Encabezado — FORMACIÓN Y CERTIFICACIONES",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lPQIl",
+                  "name": "Título — FORMACIÓN Y CERTIFICACIONES",
+                  "fill": "#000000",
+                  "textGrowth": "fixed-width",
+                  "width": 498,
+                  "content": "FORMACIÓN Y CERTIFICACIONES",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ubl9t",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Ug8CN",
+              "name": "Puesto — Certificación — Programador Analista en Lenguaje PHP",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "R2zrM5",
+                  "name": "Línea — Certificación — Programador Analista en Lenguaje PHP",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hBf59",
+                      "name": "Cargo",
+                      "fill": "#000000",
+                      "content": "Certificación — Programador Analista en Lenguaje PHP",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "WqN1j",
+                      "name": "Fechas",
+                      "fill": "#333333",
+                      "content": "2019",
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "a0SPeN",
+                  "name": "Organización",
+                  "fill": "#444444",
+                  "textGrowth": "fixed-width",
+                  "width": 498,
+                  "content": "Proyecto USAID Puentes para el Empleo y la Cámara Salvadoreña de Tecnologías de Información y Comunicaciones",
+                  "lineHeight": 1.3,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KdXBn",
+              "name": "Puesto — Bachillerato Administrativo Contable",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "GL61G",
+                  "name": "Línea — Bachillerato Administrativo Contable",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tSSed",
+                      "name": "Cargo",
+                      "fill": "#000000",
+                      "content": "Bachillerato Administrativo Contable",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Hv2hL",
+                      "name": "Fechas",
+                      "fill": "#333333",
+                      "content": "2018",
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Deojx",
+                  "name": "Organización",
+                  "fill": "#444444",
+                  "textGrowth": "fixed-width",
+                  "width": 498,
+                  "content": "Centro Escolar Amatepec, San Salvador, El Salvador",
+                  "lineHeight": 1.3,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "sLoQA",
+      "x": 834,
+      "y": 79.5,
+      "name": "CV Harvard A4 — Página 2",
+      "clip": true,
+      "width": 594,
+      "height": 842,
+      "fill": "#ffffffff",
+      "layout": "vertical",
+      "gap": 14,
+      "padding": [
+        34,
+        48,
+        30,
+        48
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "nUHYB",
+          "name": "Sección — EXPERIENCIA PROFESIONAL (CONTINUACIÓN)",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "AHuwR",
+              "name": "Encabezado — EXPERIENCIA PROFESIONAL (CONTINUACIÓN)",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zzNfC",
+                  "name": "Título — EXPERIENCIA PROFESIONAL (CONTINUACIÓN)",
+                  "fill": "#000000",
+                  "textGrowth": "fixed-width",
+                  "width": 498,
+                  "content": "EXPERIENCIA PROFESIONAL (CONTINUACIÓN)",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "f0cauu",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "x7idGF",
+              "name": "Puesto — Web Developer & CMS Specialist",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nVauF",
+                  "name": "Línea — Web Developer & CMS Specialist",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AQvET",
+                      "name": "Cargo",
+                      "fill": "#000000",
+                      "content": "Web Developer & CMS Specialist",
+                      "lineHeight": 1.3,
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W8Hokn",
+                      "name": "Fechas",
+                      "fill": "#333333",
+                      "content": "2017 – 2019",
+                      "lineHeight": 1.3,
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "LfRfm",
+                  "name": "Organización",
+                  "fill": "#444444",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Freelance & Consulting, San Salvador, El Salvador",
+                  "lineHeight": 1.3,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "frame",
+                  "id": "ybx1A",
+                  "name": "Logros",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    3,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x4E5fC",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "o3UYyp",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.3,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BKTOA",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Desarrollé sitios corporativos y tiendas en línea con WordPress, WooCommerce, Elementor y Divi.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E71fk",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PDrbF",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "is2pY",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Implementé e-commerce con WooCommerce: catálogos, checkout, pasarelas de pago e integración con servicios de correo y analítica.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B1lgkA",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gicNy",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "U8tiRW",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Diseñé interfaces a partir de prototipos de Figma, con sistemas de componentes reutilizables y enfoque mobile-first.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pYvGE",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NEtSQ",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.3,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ThFIW",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Construí soluciones de inventario, facturación y reportería con PHP, MySQL y SQL Server para clientes de distintos sectores.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "V4htd",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NwBMr",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.3,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T983G8",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Ejecuté consultorías de optimización de rendimiento web (WPO) y auditorías SEO técnica y on-page.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bdd2e",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "h6TxT",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NT82p",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Documenté procesos, manuales de usuario y entregables técnicos para clientes.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "V2lLy3",
+          "name": "Sección — PROYECTOS DESTACADOS",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "cf9aq",
+              "name": "Encabezado — PROYECTOS DESTACADOS",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jpTGR",
+                  "name": "Título — PROYECTOS DESTACADOS",
+                  "fill": "#000000",
+                  "content": "PROYECTOS DESTACADOS",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "doYc8",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z1Nfr2",
+              "name": "Proyecto — NUMO — Automatización contable con IA",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "K8GE0",
+                  "name": "Título — NUMO — Automatización contable con IA",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "UKQQL",
+                      "name": "Nombre del proyecto",
+                      "fill": "#000000",
+                      "content": "NUMO — Automatización contable con IA",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "v30xfB",
+                      "name": "Stack",
+                      "fill": "#555555",
+                      "content": "React · CodeIgniter 4 · Gemini · Odoo · Docker",
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RiQEv",
+                  "name": "Aportes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "R3Du4n",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N8XlFl",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DgUg7",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Diseñé la arquitectura full-stack: API en CodeIgniter 4, SPA en React 19 y MySQL con Docker.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ojDap",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kYeNC",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gL0xv",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Integré OCR con Gemini, sincronización con Odoo ERP (XML-RPC) y facturación electrónica (DTE).",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h0IhEh",
+              "name": "Proyecto — DALE CLICK SV — Marketplace de subastas",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fLdD3",
+                  "name": "Título — DALE CLICK SV — Marketplace de subastas",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BvbwJ",
+                      "name": "Nombre del proyecto",
+                      "fill": "#000000",
+                      "content": "DALE CLICK SV — Marketplace de subastas",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bG8F4",
+                      "name": "Stack",
+                      "fill": "#555555",
+                      "content": "React · TypeScript · CodeIgniter 4 · JWT",
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "unxKi",
+                  "name": "Aportes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "AUIkf",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gkmAi",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CkRop",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Desarrollé el marketplace de compras y subastas, con comprador, vendedor verificado y pagos.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "h8xUG",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "glYaI",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gJUXH",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Construí la API con JWT y Google OAuth: perfil, verificación de identidad y dashboard.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JNah6",
+              "name": "Proyecto — TRANSEXPRESS — Courier y shopping mall",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "i6FQhj",
+                  "name": "Título — TRANSEXPRESS — Courier y shopping mall",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mFzGD",
+                      "name": "Nombre del proyecto",
+                      "fill": "#000000",
+                      "content": "TRANSEXPRESS — Courier y shopping mall",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uANbp",
+                      "name": "Stack",
+                      "fill": "#555555",
+                      "content": "React · Node.js · PHP · AWS S3 · Firebase",
+                      "textAlign": "right",
+                      "fontFamily": "Times New Roman",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zliis",
+                  "name": "Aportes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "padding": [
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uoeQw",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iBKrK",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "X0xlA",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Desarrollé la plataforma de compra y envío de paquetes desde EE. UU. y los paneles de pedidos.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q5bhKa",
+                      "name": "Bullet",
+                      "width": "fill_container",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "u7PowJ",
+                          "name": "Punto",
+                          "fill": "#000000",
+                          "content": "•",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "K8aCX6",
+                          "name": "Texto",
+                          "fill": "#222222",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Integré AWS S3, Firebase y una API en Node.js con TypeScript, desplegada con Docker.",
+                          "lineHeight": 1.35,
+                          "fontFamily": "Times New Roman",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "lFdkZ",
+          "name": "Sección — HABILIDADES TÉCNICAS",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jCn2w",
+              "name": "Encabezado — HABILIDADES TÉCNICAS",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YwCqO",
+                  "name": "Título — HABILIDADES TÉCNICAS",
+                  "fill": "#000000",
+                  "textGrowth": "fixed-width",
+                  "width": 498,
+                  "content": "HABILIDADES TÉCNICAS",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ey0yG",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "X6VlHa",
+              "name": "Línea — Lenguajes:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fq4vc",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Lenguajes:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Ev86K",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "PHP, JavaScript / TypeScript, SQL, C# (.NET, en formación)",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BsdUt",
+              "name": "Línea — Frontend y UX:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "d2AqFE",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Frontend y UX:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "yRCk3",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "React 19, Next.js, TypeScript, Tailwind CSS, Inertia, Zustand / Redux, TanStack Query, Vite, SPAs, PWAs, Bootstrap, diseño responsive",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "u6CSu",
+              "name": "Línea — Backend y APIs:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N6Mrbm",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Backend y APIs:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "gTBbZ",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Node.js (Express, NestJS), Laravel, CodeIgniter 3/4, REST / SOAP / XML-RPC, plugins y APIs a medida",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QKcZT",
+              "name": "Línea — Datos e infraestructura:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fxIVg",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Datos e infraestructura:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "j1hVx4",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "MySQL, SQL Server, PostgreSQL, MongoDB, Redis (caché y colas), Docker, Docker Compose, Nginx, AWS S3, Google Cloud, Firebase, Git",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Nupcn",
+              "name": "Línea — Calidad y DevOps:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LEZd9",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Calidad y DevOps:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "bLS92",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "CI/CD (GitHub Actions), Dokploy, PHPUnit / Pest, Jest / Vitest, ESLint / Prettier, migraciones versionadas, despliegue automatizado",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "l3Gv2",
+              "name": "Línea — CMS y diseño:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mx6mv",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "CMS y diseño:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "WrdhC",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "WordPress, WooCommerce, Elementor, Divi, Figma, WPO y SEO técnico",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ELodP",
+              "name": "Línea — IA e integraciones:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bVFfz",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "IA e integraciones:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "COGkB",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "OpenAI / Gemini, prompt engineering, automatización de flujos, Odoo (XML-RPC), facturación electrónica (DTE), pasarelas de pago, Firebase Auth / FCM",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W0Qv8h",
+              "name": "Línea — Metodologías:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "O5IoU0",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Metodologías:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "n1pkX5",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Principios SOLID, patrones de diseño, integración continua, documentación técnica (LaTeX y Markdown)",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PV2nf",
+          "name": "Sección — IDIOMAS",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "frame",
+              "id": "KC4HO",
+              "name": "Encabezado — IDIOMAS",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 3,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "m7PNS",
+                  "name": "Título — IDIOMAS",
+                  "fill": "#000000",
+                  "textGrowth": "fixed-width",
+                  "width": 498,
+                  "content": "IDIOMAS",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "rectangle",
+                  "id": "n6YHHm",
+                  "name": "Regla",
+                  "fill": "#000000",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Qd4tE",
+              "name": "Línea — Español:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "P4zyc",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Español:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "gLIfK",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "nativo",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QSDR1",
+              "name": "Línea — Inglés:",
+              "width": "fill_container",
+              "gap": 5,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eKSnT",
+                  "name": "Etiqueta",
+                  "fill": "#000000",
+                  "content": "Inglés:",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "zGT6f",
+                  "name": "Valor",
+                  "fill": "#222222",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "B2 — intermedio alto",
+                  "lineHeight": 1.35,
+                  "fontFamily": "Times New Roman",
+                  "fontSize": 10,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "y9dUNh",
+          "layoutPosition": "absolute",
+          "x": 48,
+          "y": 794,
+          "name": "Pie de página 2",
+          "fill": "#777777",
+          "textGrowth": "fixed-width",
+          "width": 498,
+          "content": "Paúl Pérez  ·  Currículum Vitae  ·  Página 2 de 2",
+          "textAlign": "center",
+          "fontFamily": "Times New Roman",
+          "fontSize": 8.5,
+          "fontWeight": "normal"
+        }
+      ]
+    }
+  ],
+  "fileToken": "962ed79d-c69c-43d0-af24-dc185e814196"
+}

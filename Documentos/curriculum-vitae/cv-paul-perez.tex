@@ -1,0 +1,191 @@
+\documentclass[letterpaper,11pt]{article}
+
+% =====================  Codificación, idioma y tipografía  =====================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{mathptmx}        % Times
+\usepackage{microtype}
+
+% =====================  Márgenes  =====================
+\usepackage[letterpaper,margin=1.9cm,footskip=0.9cm]{geometry}
+
+% =====================  Paquetes  =====================
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[explicit]{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+
+% =====================  Paleta monocroma  =====================
+\definecolor{blackink}{HTML}{000000}
+\definecolor{graytext}{HTML}{555555}
+
+% =====================  Enlaces  =====================
+\hypersetup{
+  hidelinks,
+  pdftitle   = {Currículum Vitae — Paúl Pérez},
+  pdfauthor  = {Paúl Pérez},
+  pdfsubject = {Full Stack Developer — PHP, React, TypeScript, Node.js}
+}
+
+% =====================  Pie de página (sin cabecera: menos ruido para ATS)  =====================
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Página \thepage~de~\pageref{LastPage}}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Página \thepage~de~\pageref{LastPage}}%
+}
+
+% =====================  Estilo de secciones  =====================
+\setcounter{secnumdepth}{0}
+\titleformat{\section}[block]
+  {\normalfont\large\bfseries\color{blackink}}
+  {}{0pt}{#1}
+  [\vspace{-3pt}{\color{blackink}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+
+% =====================  Tipografía general  =====================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{
+  leftmargin = 1.1em,
+  label      = \textbullet,
+  topsep     = 3pt,
+  itemsep    = 2pt,
+  parsep     = 0pt,
+  partopsep  = 0pt
+}
+
+% =====================  Macros de contenido  =====================
+% Puesto: cargo y fechas en una línea; organización debajo. Bloque sin cortes de página.
+\newcommand{\puesto}[3]{%
+  \par\vspace{7pt}\needspace{5\baselineskip}%
+  \noindent{\bfseries\color{blackink} #1}\hfill{\small\color{graytext} #2}\par\nopagebreak
+  \vspace{1pt}%
+  \noindent{\itshape\color{graytext} #3}\par\nopagebreak
+}
+
+% Proyecto: nombre y enlace visible en una línea; stack debajo
+\newcommand{\proyecto}[3]{%
+  \par\vspace{6pt}\needspace{4\baselineskip}%
+  \noindent{\bfseries\color{blackink} #1}\hfill{\small\color{graytext} #3}\par\nopagebreak
+  \noindent{\small\color{graytext} #2}\par\nopagebreak
+}
+
+% Cargo anterior en la misma empresa: título normal y fechas a la derecha
+\newcommand{\puestoprevio}[2]{%
+  \noindent{\color{blackink} #1}\hfill{\small\color{graytext} #2}\par\nopagebreak
+}
+
+% Habilidad: línea de texto plano "Etiqueta: valor" (se lee bien en ATS)
+\newcommand{\habilidad}[2]{%
+  \par\vspace{3pt}%
+  \noindent\textbf{#1:} #2\par
+}
+
+% Evita que un título quede huérfano al final de la página
+\newcommand{\needspace}[1]{%
+  \par\begingroup
+  \setlength{\dimen0}{#1}%
+  \dimen2=\pagegoal\advance\dimen2 by -\pagetotal
+  \ifdim\dimen0>\dimen2\vfil\penalty-10000\fi
+  \endgroup}
+
+% =========================================================================
+\begin{document}
+
+% ------------------------------------------------------------------
+%  Encabezado
+% ------------------------------------------------------------------
+\begin{center}
+  {\LARGE\bfseries\color{blackink} PAÚL PÉREZ}\par\vspace{3pt}
+  {\color{blackink} Senior Full Stack Developer — PHP · React · TypeScript · Node.js}\par\vspace{4pt}
+  {\small\color{graytext} San Salvador, El Salvador~•~+503 7956 8140~•~\href{mailto:paulperezsv@gmail.com}{paulperezsv@gmail.com}}\par\vspace{1pt}
+  {\small\color{graytext} \href{https://paulperez.dev}{paulperez.dev}~•~\href{https://linkedin.com/in/paul-perez-dev}{linkedin.com/in/paul-perez-dev}~•~\href{https://github.com/paulalvarado}{github.com/paulalvarado}}\par
+\end{center}
+\vspace{-4pt}
+{\color{blackink}\rule{\linewidth}{0.8pt}}
+
+% ------------------------------------------------------------------
+\section{PERFIL PROFESIONAL}
+
+Desarrollador Full Stack con más de 7 años en Web Informática, donde ingresé como Junior en 2019 y soy Senior desde diciembre de 2023. Construyo sistemas empresariales con PHP (CodeIgniter 4, Laravel) y React con TypeScript, y me especializo en integraciones de negocio: Odoo ERP, facturación electrónica (DTE) ante el Ministerio de Hacienda y cobros con Wompi y Serfinsa, desplegados con Docker, Dokploy y GitHub Actions.
+
+% ------------------------------------------------------------------
+\section{EXPERIENCIA PROFESIONAL}
+
+\puesto{Senior Full Stack Developer}{diciembre 2023 – presente}{Web Informática S.A. de C.V., San Salvador, El Salvador}
+\puestoprevio{Junior Developer}{octubre 2019 – noviembre 2023}
+\begin{itemize}
+  \item Desarrollé como responsable principal una plataforma SaaS contable con IA: API en CodeIgniter 4, SPA en React 19 y MySQL, multiempresa y multipaís, con más de 370 pruebas automatizadas (PHPUnit y Vitest) y despliegue con Docker y Dokploy.
+  \item Integré OCR con Gemini para leer facturas de compra y registrarlas en Odoo ERP (XML-RPC) con impuestos y retenciones por línea, y la emisión de DTE firmados y transmitidos al Ministerio de Hacienda.
+  \item Implementé el cobro recurrente de suscripciones con Wompi: tokenización de tarjetas, cobros programados con idempotencia y bloqueo contra ejecuciones dobles, verificación de firma de webhooks y límite de intentos.
+  \item Soy de los primeros a quienes mi jefe asigna las incidencias de producción y resuelvo consultas técnicas del equipo. En NUMO atendí 8 incidentes del cliente (impuestos, OCR y Odoo) y corregí 7, entre ellos la sincronización de proveedores, que tardaba hasta 1 hora y bloqueaba la operación y pasó a segundo plano.
+  \item Para otros clientes construí un marketplace de compras y subastas (React, TypeScript y CodeIgniter 4) con pagos por Serfinsa y Google OAuth, y un despliegue con GitHub Actions que corre las pruebas en cada merge, instala en producción con un runner propio y permite revertir a la versión anterior.
+\end{itemize}
+
+\puesto{Full Stack Developer (freelance)}{agosto 2023 – junio 2024}{English 4 Call Center S.A. de C.V., San Salvador, El Salvador~·~en paralelo a Web Informática}
+\begin{itemize}
+  \item Migré plataformas en CodeIgniter a servicios en Node.js, con endpoints documentados y capas separadas.
+  \item Desarrollé interfaces en React y TypeScript a partir de prototipos de Figma, con autenticación JWT e integración de APIs REST de terceros.
+\end{itemize}
+
+\puesto{Web Developer \& CMS Specialist (freelance)}{2017 – 2019}{San Salvador, El Salvador}
+\begin{itemize}
+  \item Desarrollé sitios corporativos y tiendas en línea con WordPress y WooCommerce (catálogos, checkout y pasarelas de pago).
+  \item Construí soluciones de inventario, facturación y reportería con PHP, MySQL y SQL Server para clientes de distintos sectores.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\needspace{7\baselineskip}
+\section{PROYECTOS PERSONALES (CÓDIGO ABIERTO)}
+
+\proyecto{VisionExtract AI — PDF e imágenes a Markdown con IA}{React 19 · TypeScript · Express · Gemini · PostgreSQL + pgvector · Docker}{\href{https://github.com/paulalvarado/VisionExtract-AI}{github.com/paulalvarado/VisionExtract-AI}}
+\begin{itemize}
+  \item Gemini detecta las tablas, gráficos y figuras de cada página; cada región se extrae aparte y vuelve al Markdown como tabla GFM, diagrama Mermaid o descripción.
+  \item Lo extraído se guarda en una biblioteca con índice vectorial (pgvector) para consultas RAG con citas a la página de origen.
+\end{itemize}
+
+\proyecto{AudioExtract — separación de pistas de audio en local}{Tauri 2 · Rust · React 19 · TypeScript · Python · Demucs v4 / BS-RoFormer}{\href{https://github.com/paulalvarado/AudioExtract}{github.com/paulalvarado/AudioExtract}}
+\begin{itemize}
+  \item App de escritorio que separa una canción en pistas por instrumento con modelos abiertos y elige el modelo según haya GPU o no.
+  \item Mezclador en tiempo real con tono (±12 semitonos) y tempo (50–150\,\%) independientes; CI y publicación de versiones (v1.2.0) con GitHub Actions.
+\end{itemize}
+
+\proyecto{¿Por quién votar? 2027 — sitio cívico sin rastreo}{Astro · Node.js · Cloudflare Turnstile · Docker}{\href{https://votar.paulperez.dev}{votar.paulperez.dev}}
+\begin{itemize}
+  \item Sitio estático sobre las candidaturas de las elecciones de El Salvador 2027, con CSP estricta y sin cookies, analítica ni base de datos.
+  \item Su única ruta dinámica está protegida con Turnstile verificado en el servidor, control de origen y límite de envíos sin guardar la IP.
+\end{itemize}
+
+% ------------------------------------------------------------------
+\needspace{7\baselineskip}
+\section{HABILIDADES TÉCNICAS}
+
+\habilidad{Backend y APIs}{PHP (CodeIgniter 3/4, Laravel), Node.js (Express), APIs REST, XML-RPC, webhooks}
+\habilidad{Frontend y UI}{React 19, TypeScript, JavaScript, Vite, Tailwind CSS, Radix UI, Zustand, TanStack Query, React Hook Form, Zod, Inertia, Astro}
+\habilidad{Datos}{MySQL, PostgreSQL (pgvector), SQL Server, Redis (caché y colas)}
+\habilidad{DevOps y Cloud}{Docker, Docker Compose, Dokploy, GitHub Actions (CI/CD), Nginx, AWS S3, Google Cloud, Firebase, Git}
+\habilidad{Calidad}{PHPUnit, Pest, Vitest, ESLint, Prettier, migraciones versionadas}
+\habilidad{Integraciones e IA}{Odoo ERP, facturación electrónica (DTE), Wompi, Serfinsa, OAuth, Gemini (OCR, extracción y RAG)}
+\habilidad{CMS}{WordPress, WooCommerce}
+
+% ------------------------------------------------------------------
+\needspace{7\baselineskip}
+\section{FORMACIÓN}
+
+\textbf{Programador Analista en Lenguaje PHP}\hfill{\small\color{graytext} 2019}\par
+{\itshape\color{graytext} Fundación Gloria de Kriete — Proyecto USAID Puentes para el Empleo y CASATIC}\par
+
+% ------------------------------------------------------------------
+\needspace{7\baselineskip}
+\section{IDIOMAS}
+
+Español: nativo~·~Inglés: técnico (lectura de documentación)
+
+\end{document}

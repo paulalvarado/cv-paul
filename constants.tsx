@@ -24,77 +24,75 @@ export const PORTFOLIO_DATA: PortfolioData = {
 ██║     ███████╗██║  ██║███████╗███████╗
 ╚═╝     ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝`,
   },
-  about: "Senior Full Stack Developer con amplia experiencia liderando proyectos web de alto rendimiento. Especialista en el ecosistema JavaScript con ReactJS y NodeJS, complementado con un sólido dominio de PHP y frameworks como Laravel y Codeigniter. Recientemente he integrado NextJS en mi flujo de trabajo para optimizar el SEO y la experiencia de usuario. Soy experto en WordPress, desarrollando desde plugins a la medida hasta ecosistemas completos con WooCommerce, Elementor y Divi, siempre bajo una visión de diseño centrada en el usuario (Figma).",
+  about: "Desarrollador Full Stack con más de 7 años en Web Informática, donde ingresé como Junior en 2019 y soy Senior desde diciembre de 2023. Construyo sistemas empresariales con PHP (CodeIgniter 4, Laravel) y React con TypeScript, y me especializo en integraciones de negocio: Odoo ERP, facturación electrónica (DTE) ante el Ministerio de Hacienda y cobros con Wompi y Serfinsa, desplegados con Docker, Dokploy y GitHub Actions.",
   experiences: [
     {
       role: "Senior Full Stack Developer",
       company: "Web Informática S.A. de C.V.",
-      period: "2019 — Presente",
+      period: "Diciembre 2023 — Presente",
       highlights: [
-        "Desarrollo de plataformas empresariales escalables con PHP (CodeIgniter 3/4 y Laravel) y APIs en NodeJS (Express y NestJS).",
-        "Construcción de SPAs y paneles administrativos con React y TypeScript sobre Vite e Inertia, con Tailwind CSS, componentes accesibles (Radix/Headless UI) y manejo de estado y datos con Zustand, TanStack Query, React Hook Form y Zod.",
-        "Diseño y optimización de bases de datos relacionales (MySQL, SQL Server, PostgreSQL) usando Redis para caché y colas de trabajos en background.",
-        "Implementación de autenticación y seguridad: JWT, Passport, Sanctum, OAuth, cifrado de credenciales y control de roles y permisos.",
-        "Integraciones con ERP (Odoo vía XML-RPC), facturación electrónica (DTE) y servicios de terceros: pasarelas de pago, correo transaccional y almacenamiento en la nube (AWS S3, Google Cloud, Firebase).",
-        "Automatización de reportes y documentos empresariales (Excel y PDF) con PhpSpreadsheet, TCPDF, FPDF y Dompdf.",
-        "Contenerización de servicios con Docker y Docker Compose, y despliegues automatizados en PaaS self-hosted (Dokploy) con Nginx, dominios personalizados, HTTPS y bases de datos gestionadas.",
-        "Calidad de código y testing: PHPUnit, Pest, Jest y Vitest, ESLint/Prettier, migraciones versionadas, control de versiones con Git/GitHub y pipelines CI/CD en GitHub Actions.",
-        "Documentación técnica y funcional (LaTeX, Markdown y diagramas de arquitectura) y adopción de flujos de trabajo asistidos por IA con verificación por checkpoints para acelerar entregas sin perder trazabilidad."
+        "Desarrollé como responsable principal una plataforma SaaS contable con IA: API en CodeIgniter 4, SPA en React 19 y MySQL, multiempresa y multipaís, con más de 370 pruebas automatizadas (PHPUnit y Vitest) y despliegue con Docker y Dokploy.",
+        "Integré OCR con Gemini para leer facturas de compra y registrarlas en Odoo ERP (XML-RPC) con impuestos y retenciones por línea, y la emisión de DTE firmados y transmitidos al Ministerio de Hacienda.",
+        "Implementé el cobro recurrente de suscripciones con Wompi: tokenización de tarjetas, cobros programados con idempotencia y bloqueo contra ejecuciones dobles, verificación de firma de webhooks y límite de intentos.",
+        "Soy de los primeros a quienes mi jefe asigna las incidencias de producción y resuelvo consultas técnicas del equipo. En NUMO atendí 8 incidentes del cliente (impuestos, OCR y Odoo) y corregí 7, entre ellos la sincronización de proveedores, que tardaba hasta 1 hora y bloqueaba la operación y pasó a segundo plano.",
+        "Para otros clientes construí un marketplace de compras y subastas (React, TypeScript y CodeIgniter 4) con pagos por Serfinsa y Google OAuth, y un despliegue con GitHub Actions que corre las pruebas en cada merge, instala en producción con un runner propio y permite revertir a la versión anterior."
       ]
     },
     {
-      role: "Full Stack Developer",
+      role: "Junior Developer",
+      company: "Web Informática S.A. de C.V.",
+      period: "Octubre 2019 — Noviembre 2023",
+      highlights: [
+        "Ingresé al terminar la certificación de Programador Analista en Lenguaje PHP y ascendí a Senior Full Stack Developer en diciembre de 2023."
+      ]
+    },
+    {
+      role: "Full Stack Developer (freelance)",
       company: "English 4 Call Center",
-      period: "2023 — 2024",
+      period: "Agosto 2023 — Junio 2024",
       highlights: [
-        "Migración de plataformas legacy en CodeIgniter a APIs y servicios modernos en NodeJS, documentando endpoints y separando responsabilidades por capas.",
-        "Diseño y desarrollo de interfaces reactivas en ReactJS con TypeScript a partir de prototipos de Figma, con componentes reutilizables y diseño responsive.",
-        "Implementación de autenticación con JWT, integración de servicios REST de terceros y optimización de consultas a base de datos.",
-        "Automatización de despliegues con Docker y mantenimiento de servidores cloud para entornos educativos, priorizando disponibilidad y rendimiento."
+        "Migré plataformas en CodeIgniter a servicios en Node.js, con endpoints documentados y capas separadas.",
+        "Desarrollé interfaces en React y TypeScript a partir de prototipos de Figma, con autenticación JWT e integración de APIs REST de terceros."
       ]
     },
     {
-      role: "Web Developer & CMS Specialist",
-      company: "Freelance & Consulting",
+      role: "Web Developer & CMS Specialist (freelance)",
+      company: "Freelance",
       period: "2017 — 2019",
       highlights: [
-        "Desarrollo de sitios web corporativos con WordPress, Elementor y Divi, incluyendo plugins a medida, temas personalizados y despliegues contenerizados con Docker.",
-        "Implementación de e-commerce con WooCommerce: catálogos, checkout, pasarelas de pago e integración con servicios de correo y analítica.",
-        "Creación de soluciones a medida para gestión de inventarios, facturación y reportería con PHP, MySQL y SQL Server.",
-        "Consultoría en optimización de rendimiento web (WPO) y auditorías SEO técnica y on-page.",
-        "Diseño de interfaces a partir de prototipos de Figma, con sistemas de componentes reutilizables y enfoque mobile-first.",
-        "Documentación de procesos, manuales de usuario y entregables técnicos para clientes."
+        "Desarrollé sitios corporativos y tiendas en línea con WordPress y WooCommerce (catálogos, checkout y pasarelas de pago).",
+        "Construí soluciones de inventario, facturación y reportería con PHP, MySQL y SQL Server para clientes de distintos sectores."
       ]
     }
   ],
   skills: [
     {
-      name: "// js_ecosystem",
-      items: ["ReactJS", "TypeScript", "NodeJS", "NestJS", "Express", "NextJS", "Inertia", "Zustand/Redux", "TanStack Query", "Vite"]
+      name: "// backend_apis",
+      items: ["PHP", "CodeIgniter 3/4", "Laravel", "Node.js (Express)", "APIs REST", "XML-RPC", "Webhooks"]
     },
     {
-      name: "// php_frameworks",
-      items: ["PHP", "Laravel", "Codeigniter (v3/v4)", "APIs REST/SOAP/XML-RPC", "Custom Plugins"]
+      name: "// frontend_ui",
+      items: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Radix UI", "Zustand", "TanStack Query", "React Hook Form", "Zod", "Inertia", "Astro"]
     },
     {
-      name: "// wordpress_stack",
-      items: ["WordPress", "Elementor", "Divi", "WooCommerce", "WPO & SEO"]
+      name: "// data",
+      items: ["MySQL", "PostgreSQL (pgvector)", "SQL Server", "Redis"]
     },
     {
-      name: "// data_infrastructure",
-      items: ["MySQL", "SQL Server", "PostgreSQL", "MongoDB", "Redis", "Docker", "Nginx", "AWS S3", "Google Cloud", "Firebase", "Git"]
+      name: "// devops_cloud",
+      items: ["Docker", "Docker Compose", "Dokploy", "GitHub Actions (CI/CD)", "Nginx", "AWS S3", "Google Cloud", "Firebase", "Git"]
     },
     {
-      name: "// delivery_quality",
-      items: ["CI/CD (GitHub Actions)", "Dokploy (PaaS)", "PHPUnit/Pest", "Jest/Vitest", "ESLint/Prettier", "Documentación (LaTeX)"]
+      name: "// quality",
+      items: ["PHPUnit", "Pest", "Vitest", "ESLint", "Prettier", "Migraciones versionadas"]
     },
     {
       name: "// integrations_ai",
-      items: ["Odoo (XML-RPC)", "Facturación electrónica (DTE)", "Pasarelas de pago", "Firebase Auth/FCM", "OpenAI/Gemini", "Flujos asistidos por IA"]
+      items: ["Odoo ERP (XML-RPC)", "Facturación electrónica (DTE)", "Wompi", "Serfinsa", "OAuth", "Gemini (OCR, extracción y RAG)"]
     },
     {
-      name: "// design_tools",
-      items: ["Figma (Básico)", "UI/UX Concepts", "Tailwind CSS", "shadcn/Radix", "Responsive Design"]
+      name: "// cms",
+      items: ["WordPress", "WooCommerce"]
     }
   ],
   contact: {
