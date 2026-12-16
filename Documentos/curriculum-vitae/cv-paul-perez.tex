@@ -14,8 +14,6 @@
 \usepackage{xcolor}
 \usepackage{enumitem}
 \usepackage[explicit]{titlesec}
-\usepackage{fancyhdr}
-\usepackage{lastpage}
 \usepackage{hyperref}
 
 % =====================  Paleta monocroma  =====================
@@ -30,16 +28,8 @@
   pdfsubject = {Full Stack Developer — PHP, React, TypeScript, Node.js}
 }
 
-% =====================  Pie de página (sin cabecera: menos ruido para ATS)  =====================
-\pagestyle{fancy}
-\fancyhf{}
-\renewcommand{\headrulewidth}{0pt}
-\fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Página \thepage~de~\pageref{LastPage}}
-\fancypagestyle{plain}{%
-  \fancyhf{}%
-  \renewcommand{\headrulewidth}{0pt}%
-  \fancyfoot[C]{\footnotesize\color{graytext} Paúl Pérez~·~Página \thepage~de~\pageref{LastPage}}%
-}
+% =====================  Sin cabecera ni pie: el texto del pie se cuela en el parseo del ATS  =====================
+\pagestyle{empty}
 
 % =====================  Estilo de secciones  =====================
 \setcounter{secnumdepth}{0}
@@ -77,11 +67,6 @@
   \noindent{\small\color{graytext} #2}\par\nopagebreak
 }
 
-% Cargo anterior en la misma empresa: título normal y fechas a la derecha
-\newcommand{\puestoprevio}[2]{%
-  \noindent{\color{blackink} #1}\hfill{\small\color{graytext} #2}\par\nopagebreak
-}
-
 % Habilidad: línea de texto plano "Etiqueta: valor" (se lee bien en ATS)
 \newcommand{\habilidad}[2]{%
   \par\vspace{3pt}%
@@ -104,7 +89,7 @@
 % ------------------------------------------------------------------
 \begin{center}
   {\LARGE\bfseries\color{blackink} PAÚL PÉREZ}\par\vspace{3pt}
-  {\color{blackink} Senior Full Stack Developer — PHP · React · TypeScript · Node.js}\par\vspace{4pt}
+  {\color{blackink} Full Stack Developer — PHP · React · TypeScript · Node.js}\par\vspace{4pt}
   {\small\color{graytext} San Salvador, El Salvador~•~+503 7956 8140~•~\href{mailto:paulperezsv@gmail.com}{paulperezsv@gmail.com}}\par\vspace{1pt}
   {\small\color{graytext} \href{https://paulperez.dev}{paulperez.dev}~•~\href{https://linkedin.com/in/paul-perez-dev}{linkedin.com/in/paul-perez-dev}~•~\href{https://github.com/paulalvarado}{github.com/paulalvarado}}\par
 \end{center}
@@ -114,30 +99,44 @@
 % ------------------------------------------------------------------
 \section{PERFIL PROFESIONAL}
 
-Desarrollador Full Stack con más de 7 años en Web Informática, donde ingresé como Junior en 2019 y soy Senior desde diciembre de 2023. Construyo sistemas empresariales con PHP (CodeIgniter 4, Laravel) y React con TypeScript, y me especializo en integraciones de negocio: Odoo ERP, facturación electrónica (DTE) ante el Ministerio de Hacienda y cobros con Wompi y Serfinsa, desplegados con Docker, Dokploy y GitHub Actions.
+Desarrollador Full Stack con 9 años de experiencia, 7 de ellos en Web Informática, construyendo sistemas empresariales con PHP (CodeIgniter 4) y React con TypeScript. Me especializo en integraciones de negocio: Odoo ERP, facturación electrónica (DTE) ante el Ministerio de Hacienda y cobros con Wompi y Serfinsa, con pruebas automatizadas y despliegue continuo con Docker, Dokploy y GitHub Actions.
 
 % ------------------------------------------------------------------
 \section{EXPERIENCIA PROFESIONAL}
 
+% Cada cargo lleva su propio bloque Puesto -> Empresa -> Fechas para que el ATS
+% asigne cada viñeta al cargo correcto (antes las del Senior quedaban bajo el Junior).
 \puesto{Senior Full Stack Developer}{diciembre 2023 – presente}{Web Informática S.A. de C.V., San Salvador, El Salvador}
-\puestoprevio{Junior Developer}{octubre 2019 – noviembre 2023}
 \begin{itemize}
-  \item Desarrollé como responsable principal una plataforma SaaS contable con IA: API en CodeIgniter 4, SPA en React 19 y MySQL, multiempresa y multipaís, con más de 370 pruebas automatizadas (PHPUnit y Vitest) y despliegue con Docker y Dokploy.
-  \item Integré OCR con Gemini para leer facturas de compra y registrarlas en Odoo ERP (XML-RPC) con impuestos y retenciones por línea, y la emisión de DTE firmados y transmitidos al Ministerio de Hacienda.
-  \item Implementé el cobro recurrente de suscripciones con Wompi: tokenización de tarjetas, cobros programados con idempotencia y bloqueo contra ejecuciones dobles, verificación de firma de webhooks y límite de intentos.
-  \item Soy de los primeros a quienes mi jefe asigna las incidencias de producción y resuelvo consultas técnicas del equipo. En NUMO atendí 8 incidentes del cliente (impuestos, OCR y Odoo) y corregí 7, entre ellos la sincronización de proveedores, que tardaba hasta 1 hora y bloqueaba la operación y pasó a segundo plano.
-  \item Para otros clientes construí un marketplace de compras y subastas (React, TypeScript y CodeIgniter 4) con pagos por Serfinsa y Google OAuth, y un despliegue con GitHub Actions que corre las pruebas en cada merge, instala en producción con un runner propio y permite revertir a la versión anterior.
+  % Datos verificados en el historial de git del repo (dic 2026): commits propios y nº de pruebas.
+  % PENDIENTE (opcional): volumen real (empresas activas, facturas procesadas al mes, DTE emitidos al mes).
+  \item Desarrollé, como autor de 703 de sus 750 commits, una plataforma SaaS contable multiempresa que opera en El Salvador, con soporte para Guatemala, Honduras y Costa Rica en preparación: API en CodeIgniter 4, SPA en React 19 y MySQL, más de 370 pruebas automatizadas (PHPUnit y Vitest) y despliegue con Docker y Dokploy.
+  \item Automaticé el registro de facturas de compra en Odoo ERP (XML-RPC) con OCR de Gemini, con impuestos y retenciones por línea y compatibilidad con Odoo 16 a 19.
+  \item Implementé el cobro recurrente de suscripciones con Wompi (tokenización de tarjetas, cobros programados con idempotencia y bloqueo contra ejecuciones dobles, verificación de firma de webhooks) y su facturación electrónica: DTE firmados en PHP con OpenSSL y transmitidos al Ministerio de Hacienda, con reglas de exención.
+  \item Atendí incidencias de producción del cliente: pasé a segundo plano la sincronización de proveedores con Odoo, que bloqueaba la operación hasta 1 hora, y corregí la pérdida de sesión en cuentas con muchas compañías (cookie de más de 4 KB).
+  \item Desarrollé, como autor de 365 de sus 398 commits, una plataforma de financiamiento automotriz que conecta concesionarios y prestamistas (CodeIgniter 4 y MySQL): gestión de solicitudes y ofertas de prestamistas, y recepción automática de solicitudes por fax (correo IMAP y extracción de datos del PDF).
+  \item Para otros clientes construí un marketplace de compras y subastas (React, TypeScript y CodeIgniter 4) con pagos por Serfinsa y Google OAuth, y su pipeline en GitHub Actions: pruebas en cada merge, despliegue en producción con un runner propio y reversión a la versión anterior.
+  % Sin viñeta de liderazgo: el perfil se posiciona como Mid-Level (no ha liderado equipo oficialmente).
 \end{itemize}
 
-\puesto{Full Stack Developer (freelance)}{agosto 2023 – junio 2024}{English 4 Call Center S.A. de C.V., San Salvador, El Salvador~·~en paralelo a Web Informática}
+\puesto{Junior Developer}{octubre 2019 – noviembre 2023}{Web Informática S.A. de C.V., San Salvador, El Salvador}
 \begin{itemize}
+  % Ejemplos públicos verificados en línea (dic 2026). No se listan más clientes por confidencialidad.
+  \item Desarrollé y mantuve más de 50 sitios web con WordPress para clientes de distintos sectores, con constructores visuales (Divi y Elementor) y con temas propios en PHP; por ejemplo, atami.com.sv, elindustrial.com.sv y centroginecologico.com.sv.
+  \item Programé plugins de WordPress a la medida de cada cliente, entre ellos módulos de reportería con gráficas y métricas.
+\end{itemize}
+
+\puesto{Full Stack Developer (freelance)}{agosto 2023 – junio 2024}{English 4 Call Center S.A. de C.V., San Salvador, El Salvador}
+\begin{itemize}
+  % PENDIENTE: cuántas plataformas se migraron, por qué y qué mejoró.
   \item Migré plataformas en CodeIgniter a servicios en Node.js, con endpoints documentados y capas separadas.
   \item Desarrollé interfaces en React y TypeScript a partir de prototipos de Figma, con autenticación JWT e integración de APIs REST de terceros.
 \end{itemize}
 
+% PENDIENTE: meses de inicio y fin para unificar el formato de fechas con el resto.
 \puesto{Web Developer \& CMS Specialist (freelance)}{2017 – 2019}{San Salvador, El Salvador}
 \begin{itemize}
-  \item Desarrollé sitios corporativos y tiendas en línea con WordPress y WooCommerce (catálogos, checkout y pasarelas de pago).
+  \item Desarrollé tiendas en línea con WooCommerce (catálogos, checkout y pasarelas de pago).
   \item Construí soluciones de inventario, facturación y reportería con PHP, MySQL y SQL Server para clientes de distintos sectores.
 \end{itemize}
 
@@ -147,32 +146,34 @@ Desarrollador Full Stack con más de 7 años en Web Informática, donde ingresé
 
 \proyecto{VisionExtract AI — PDF e imágenes a Markdown con IA}{React 19 · TypeScript · Express · Gemini · PostgreSQL + pgvector · Docker}{\href{https://github.com/paulalvarado/VisionExtract-AI}{github.com/paulalvarado/VisionExtract-AI}}
 \begin{itemize}
-  \item Gemini detecta las tablas, gráficos y figuras de cada página; cada región se extrae aparte y vuelve al Markdown como tabla GFM, diagrama Mermaid o descripción.
-  \item Lo extraído se guarda en una biblioteca con índice vectorial (pgvector) para consultas RAG con citas a la página de origen.
+  \item Construí un pipeline que detecta con Gemini las tablas, gráficos y figuras de cada página, extrae cada región por separado y la devuelve al Markdown como tabla GFM, diagrama Mermaid o descripción.
+  \item Implementé una biblioteca con índice vectorial (pgvector) para consultas RAG que citan la página de origen.
 \end{itemize}
 
 \proyecto{AudioExtract — separación de pistas de audio en local}{Tauri 2 · Rust · React 19 · TypeScript · Python · Demucs v4 / BS-RoFormer}{\href{https://github.com/paulalvarado/AudioExtract}{github.com/paulalvarado/AudioExtract}}
 \begin{itemize}
-  \item App de escritorio que separa una canción en pistas por instrumento con modelos abiertos y elige el modelo según haya GPU o no.
-  \item Mezclador en tiempo real con tono (±12 semitonos) y tempo (50–150\,\%) independientes; CI y publicación de versiones (v1.2.0) con GitHub Actions.
+  \item Desarrollé una app de escritorio que separa una canción en pistas por instrumento con modelos abiertos y elige el modelo según haya GPU o no.
+  \item Construí un mezclador en tiempo real con tono (±12 semitonos) y tempo (50–150\,\%) independientes, y automaticé CI y publicación de versiones (v1.2.0) con GitHub Actions.
 \end{itemize}
 
 \proyecto{¿Por quién votar? 2027 — sitio cívico sin rastreo}{Astro · Node.js · Cloudflare Turnstile · Docker}{\href{https://votar.paulperez.dev}{votar.paulperez.dev}}
 \begin{itemize}
-  \item Sitio estático sobre las candidaturas de las elecciones de El Salvador 2027, con CSP estricta y sin cookies, analítica ni base de datos.
-  \item Su única ruta dinámica está protegida con Turnstile verificado en el servidor, control de origen y límite de envíos sin guardar la IP.
+  \item Publiqué un sitio estático sobre las candidaturas de las elecciones de El Salvador 2027, con CSP estricta y sin cookies, analítica ni base de datos.
+  \item Protegí su única ruta dinámica con Turnstile verificado en el servidor, control de origen y límite de envíos sin guardar la IP.
 \end{itemize}
 
 % ------------------------------------------------------------------
 \needspace{7\baselineskip}
 \section{HABILIDADES TÉCNICAS}
 
-\habilidad{Backend y APIs}{PHP (CodeIgniter 3/4, Laravel), Node.js (Express), APIs REST, XML-RPC, webhooks}
-\habilidad{Frontend y UI}{React 19, TypeScript, JavaScript, Vite, Tailwind CSS, Radix UI, Zustand, TanStack Query, React Hook Form, Zod, Inertia, Astro}
-\habilidad{Datos}{MySQL, PostgreSQL (pgvector), SQL Server, Redis (caché y colas)}
-\habilidad{DevOps y Cloud}{Docker, Docker Compose, Dokploy, GitHub Actions (CI/CD), Nginx, AWS S3, Google Cloud, Firebase, Git}
-\habilidad{Calidad}{PHPUnit, Pest, Vitest, ESLint, Prettier, migraciones versionadas}
-\habilidad{Integraciones e IA}{Odoo ERP, facturación electrónica (DTE), Wompi, Serfinsa, OAuth, Gemini (OCR, extracción y RAG)}
+% PENDIENTE: confirmar que Laravel, Redis, Pest, Nginx, AWS S3, Firebase, Zustand y TanStack Query
+% se pueden defender con un ejemplo real en entrevista; si no, quitarlos.
+\habilidad{Backend y APIs}{PHP (CodeIgniter 4, Laravel), Node.js (Express), APIs REST, XML-RPC, webhooks}
+\habilidad{Frontend y UI}{React, TypeScript, JavaScript, Vite, Tailwind CSS, TanStack Query, Zustand, Astro}
+\habilidad{Datos}{MySQL, PostgreSQL (pgvector), SQL Server, Redis}
+\habilidad{DevOps y Cloud}{Docker, Dokploy, GitHub Actions (CI/CD), Nginx, AWS S3, Firebase, Git}
+\habilidad{Calidad}{PHPUnit, Pest, Vitest, migraciones versionadas}
+\habilidad{Integraciones e IA}{Odoo ERP, facturación electrónica (DTE), Wompi, Serfinsa, OAuth y JWT, Gemini (OCR y RAG)}
 \habilidad{CMS}{WordPress, WooCommerce}
 
 % ------------------------------------------------------------------
